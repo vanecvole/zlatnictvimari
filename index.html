@@ -20,12 +20,17 @@
 <header class="header">
   <div class="topbar">
     <p class="topbar__hours"><span>Po–Pá 9:00–18:00</span><span>So 10:00–14:00</span><span>Ne zavřeno</span></p>
+    <nav class="topbar__links" aria-label="Další stránky">
+      <a href="prodejna.html">Prodejna</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="prodejna.html#otevreni">Otevření 20. 12. 2026</a>
+    </nav>
   </div>
   <div class="mainbar">
     <div class="mainbar__left">
       <button class="catalog-btn" type="button" data-catalog aria-expanded="false" aria-controls="katalog-menu">
         <svg viewBox="0 0 20 14" width="18" height="14" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-        <span class="catalog-btn__text">Katalog šperků</span>
+        <span>Katalog šperků</span>
       </button>
       <form class="search js-search search--bar" action="sperky.html" method="get" role="search">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 16l5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
@@ -59,187 +64,177 @@
   </div>
 </header>
 <main id="obsah">
-  <section class="hero" aria-label="Úvod">
-    <div class="wrap hero__grid">
-      <div class="hero__copy">
-        <p class="eyebrow eyebrow--light">Zlaté šperky · Jihlava</p>
+  <section class="hero" aria-roledescription="karusel" aria-label="Úvod">
+    <div class="hero__slide is-active">
+      <img class="hero__bg" src="img/prodejna.jpg" alt="" fetchpriority="high">
+      <div class="hero__shade"></div>
+      <div class="wrap hero__copy">
+        <p class="pill">Neděle 20. prosince 2026 · ve 14:00</p>
         <h1 class="hero__title">
           <span class="hero__kicker">Zlatnictví</span>
           <span class="hero__name">Mari</span>
+          <span class="hero__tag">Zlaté šperky</span>
         </h1>
-        <p class="hero__lead">Prsteny, náušnice, řetízky, přívěsky, náramky, křížky, hodinky a brože.</p>
-        <div class="hero__actions">
-          <a class="btn btn--gold" href="sperky.html">Prohlédnout šperky</a>
-          <a class="btn btn--ghost" href="prodejna.html#otevreni">Pozvánka na otevření</a>
-        </div>
-        <dl class="hero__meta">
-          <div><dt>Adresa</dt><dd>Znojemská 647/5, 586 01 Jihlava</dd></div>
-          <div><dt>Otevřeno</dt><dd>Po–Pá 9:00–18:00 · So 10:00–14:00</dd></div>
-          <div><dt>Slavnostní otevření</dt><dd>Neděle 20. prosince 2026 ve 14:00</dd></div>
-        </dl>
+        <p class="hero__place">Znojemská 647/5, Jihlava</p>
+        <a class="btn" href="prodejna.html">Prodejna →</a>
       </div>
-      <figure class="hero__photo">
-        <span class="hero__frame" aria-hidden="true"></span>
-        <img src="img/prodejna.jpg" alt="Interiér prodejny Zlatnictví Mari s bordó mramorovou stěnou a zlatým logem" width="1080" height="1042" fetchpriority="high">
-      </figure>
+    </div>
+    <div class="hero__slide">
+      <div class="wrap poster">
+        <div>
+          <p class="pill">Zlatnictví Mari</p>
+          <p class="poster__title">Výběr<br>z nabídky</p>
+          <p>Zlaté šperky · Znojemská 647/5, Jihlava</p>
+          <a class="btn" href="sperky.html">Prohlédnout šperky</a>
+        </div>
+        <div class="poster__grid"><img src="img/prsteny/08.jpg" alt=""><img src="img/nausnice/08.jpg" alt=""><img src="img/retizky/08.jpg" alt=""><img src="img/privesky/08.jpg" alt=""><img src="img/naramky/08.jpg" alt=""><img src="img/krizky/08.jpg" alt=""></div>
+      </div>
+    </div>
+    <div class="hero__controls">
+      <button class="hero__nav" type="button" data-hero="-1" aria-label="Předchozí snímek">‹</button>
+      <button class="hero__dot" type="button" data-hero-go="0" aria-label="Snímek 1" aria-current="true"></button>
+      <button class="hero__dot" type="button" data-hero-go="1" aria-label="Snímek 2"></button>
+      <button class="hero__nav" type="button" data-hero="1" aria-label="Další snímek">›</button>
+    </div>
+  </section>
+  <a class="mobile-catalog" href="sperky.html">Katalog šperků</a>
+
+  <section class="section">
+    <div class="wrap bento"><a class="bento__card" href="prsteny.html"><span class="bento__label">Prsteny</span><img src="img/prsteny/08.jpg" alt=""></a><a class="bento__card" href="nausnice.html"><span class="bento__label">Náušnice</span><img src="img/nausnice/10.jpg" alt=""></a><a class="bento__card" href="retizky.html"><span class="bento__label">Řetízky</span><img src="img/retizky/03.jpg" alt=""></a><a class="bento__card" href="privesky.html"><span class="bento__label">Přívěsky</span><img src="img/privesky/12.jpg" alt=""></a></div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Z nabídky</h2>
+      <div class="spots">
+        <article class="spot">
+          <img class="spot__bg" src="img/naramky/20.jpg" alt="">
+          <div class="spot__shade"></div>
+          <h3 class="spot__title"><a href="naramky.html">Náramky</a></h3>
+          <div class="spot__row"><a href="naramky.html"><img src="img/naramky/04.jpg" alt=""></a><a href="naramky.html"><img src="img/naramky/06.jpg" alt=""></a><a href="naramky.html"><img src="img/naramky/10.jpg" alt=""></a><a href="naramky.html"><img src="img/naramky/14.jpg" alt=""></a></div>
+          <a class="spot__all" href="naramky.html">celý výběr</a>
+        </article>
+        <article class="spot">
+          <img class="spot__bg" src="img/hodinky/03.jpg" alt="">
+          <div class="spot__shade"></div>
+          <h3 class="spot__title"><a href="hodinky.html">Hodinky</a></h3>
+          <div class="spot__row"><a href="hodinky.html"><img src="img/hodinky/07.jpg" alt=""></a><a href="hodinky.html"><img src="img/hodinky/10.jpg" alt=""></a><a href="hodinky.html"><img src="img/hodinky/11.jpg" alt=""></a><a href="hodinky.html"><img src="img/hodinky/17.jpg" alt=""></a></div>
+          <a class="spot__all" href="hodinky.html">celý výběr</a>
+        </article>
+      </div>
     </div>
   </section>
 
-<nav class="catnav" aria-label="Kategorie šperků">
-  <div class="wrap catnav__row">
-    <a class="catnav__item" href="prsteny.html"><span class="catnav__img"><img src="img/prsteny/08.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Prsteny</span></a>
-    <a class="catnav__item" href="nausnice.html"><span class="catnav__img"><img src="img/nausnice/08.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Náušnice</span></a>
-    <a class="catnav__item" href="retizky.html"><span class="catnav__img"><img src="img/retizky/03.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Řetízky</span></a>
-    <a class="catnav__item" href="privesky.html"><span class="catnav__img"><img src="img/privesky/12.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Přívěsky</span></a>
-    <a class="catnav__item" href="naramky.html"><span class="catnav__img"><img src="img/naramky/06.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Náramky</span></a>
-    <a class="catnav__item" href="krizky.html"><span class="catnav__img"><img src="img/krizky/08.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Křížky</span></a>
-    <a class="catnav__item" href="hodinky.html"><span class="catnav__img"><img src="img/hodinky/03.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Hodinky</span></a>
-    <a class="catnav__item" href="broze.html"><span class="catnav__img"><img src="img/broze/05.jpg" alt="" loading="lazy" decoding="async"></span><span class="catnav__name">Brože</span></a>
-    <a class="catnav__item catnav__item--all" href="sperky.html"><span class="catnav__img catnav__img--all" aria-hidden="true"></span><span class="catnav__name">Všechny šperky</span></a>
-  </div>
-</nav>
-
-  <section class="section showcase">
+  <section class="section">
     <div class="wrap">
-      <div class="section__head section__head--center">
-        <p class="eyebrow">Výběr z nabídky</p>
-        <h2 class="section-title">Šperky z naší prodejny</h2>
-        <span class="ornament" aria-hidden="true"></span>
-      </div>
-      <div class="arrows arrows--float">
-        <button type="button" data-scroll="#pas" data-dir="-1" aria-label="Posunout výběr doleva">‹</button>
-        <button type="button" data-scroll="#pas" data-dir="1" aria-label="Posunout výběr doprava">›</button>
+      <h2 class="section-title">Kategorie</h2>
+      <nav class="cats" aria-label="Kategorie šperků"><a href="prsteny.html"><img src="img/prsteny/01.jpg" alt=""><span>Prsteny</span></a><a href="nausnice.html"><img src="img/nausnice/01.jpg" alt=""><span>Náušnice</span></a><a href="retizky.html"><img src="img/retizky/01.jpg" alt=""><span>Řetízky</span></a><a href="privesky.html"><img src="img/privesky/01.jpg" alt=""><span>Přívěsky</span></a><a href="naramky.html"><img src="img/naramky/01.jpg" alt=""><span>Náramky</span></a><a href="krizky.html"><img src="img/krizky/01.jpg" alt=""><span>Křížky</span></a><a href="hodinky.html"><img src="img/hodinky/01.jpg" alt=""><span>Hodinky</span></a><a href="broze.html"><img src="img/broze/01.jpg" alt=""><span>Brože</span></a></nav>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section-title">Další z výběru</h2>
+        <a class="textlink" href="sperky.html">Celý výběr</a>
+        <div class="arrows">
+          <button type="button" data-scroll="#pas" data-dir="-1" aria-label="Posunout výběr doleva">‹</button>
+          <button type="button" data-scroll="#pas" data-dir="1" aria-label="Posunout výběr doprava">›</button>
+        </div>
       </div>
       <ul class="products products--row" id="pas"><li class="product"><button type="button" data-full="img/prsteny/02.jpg" data-label="Prsten, snímek 2 z 20" aria-label="Prohlédnout: Prsten, snímek 2 z 20">
-      <span class="product__photo"><img src="img/prsteny/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/prsteny/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Prsten</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/nausnice/02.jpg" data-label="Náušnice, snímek 2 z 20" aria-label="Prohlédnout: Náušnice, snímek 2 z 20">
-      <span class="product__photo"><img src="img/nausnice/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/nausnice/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Náušnice</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/retizky/02.jpg" data-label="Řetízek, snímek 2 z 20" aria-label="Prohlédnout: Řetízek, snímek 2 z 20">
-      <span class="product__photo"><img src="img/retizky/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/retizky/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Řetízek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/privesky/02.jpg" data-label="Přívěsek, snímek 2 z 20" aria-label="Prohlédnout: Přívěsek, snímek 2 z 20">
-      <span class="product__photo"><img src="img/privesky/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/privesky/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Přívěsek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/naramky/02.jpg" data-label="Náramek, snímek 2 z 20" aria-label="Prohlédnout: Náramek, snímek 2 z 20">
-      <span class="product__photo"><img src="img/naramky/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/naramky/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Náramek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/krizky/02.jpg" data-label="Křížek, snímek 2 z 20" aria-label="Prohlédnout: Křížek, snímek 2 z 20">
-      <span class="product__photo"><img src="img/krizky/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/krizky/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Křížek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/hodinky/02.jpg" data-label="Hodinky, snímek 2 z 17" aria-label="Prohlédnout: Hodinky, snímek 2 z 17">
-      <span class="product__photo"><img src="img/hodinky/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/hodinky/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Hodinky</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/broze/02.jpg" data-label="Brož, snímek 2 z 20" aria-label="Prohlédnout: Brož, snímek 2 z 20">
-      <span class="product__photo"><img src="img/broze/02.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/broze/02.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Brož</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/prsteny/06.jpg" data-label="Prsten, snímek 6 z 20" aria-label="Prohlédnout: Prsten, snímek 6 z 20">
-      <span class="product__photo"><img src="img/prsteny/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/prsteny/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Prsten</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/nausnice/06.jpg" data-label="Náušnice, snímek 6 z 20" aria-label="Prohlédnout: Náušnice, snímek 6 z 20">
-      <span class="product__photo"><img src="img/nausnice/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/nausnice/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Náušnice</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/retizky/06.jpg" data-label="Řetízek, snímek 6 z 20" aria-label="Prohlédnout: Řetízek, snímek 6 z 20">
-      <span class="product__photo"><img src="img/retizky/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/retizky/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Řetízek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/privesky/06.jpg" data-label="Přívěsek, snímek 6 z 20" aria-label="Prohlédnout: Přívěsek, snímek 6 z 20">
-      <span class="product__photo"><img src="img/privesky/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/privesky/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Přívěsek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/naramky/06.jpg" data-label="Náramek, snímek 6 z 20" aria-label="Prohlédnout: Náramek, snímek 6 z 20">
-      <span class="product__photo"><img src="img/naramky/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/naramky/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Náramek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/krizky/06.jpg" data-label="Křížek, snímek 6 z 20" aria-label="Prohlédnout: Křížek, snímek 6 z 20">
-      <span class="product__photo"><img src="img/krizky/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/krizky/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Křížek</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/hodinky/06.jpg" data-label="Hodinky, snímek 6 z 17" aria-label="Prohlédnout: Hodinky, snímek 6 z 17">
-      <span class="product__photo"><img src="img/hodinky/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/hodinky/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Hodinky</span>
       <span class="product__more">Prohlédnout</span>
     </button></li><li class="product"><button type="button" data-full="img/broze/06.jpg" data-label="Brož, snímek 6 z 20" aria-label="Prohlédnout: Brož, snímek 6 z 20">
-      <span class="product__photo"><img src="img/broze/06.jpg" alt="" loading="eager" decoding="async"></span>
+      <span class="product__photo"><img src="img/broze/06.jpg" alt="" loading="lazy" decoding="async"></span>
       <span class="product__name">Brož</span>
       <span class="product__more">Prohlédnout</span>
     </button></li></ul>
-      <p class="section__cta"><a class="btn btn--line" href="sperky.html">Celý výběr šperků</a></p>
     </div>
   </section>
 
-  <section class="invite" id="otevreni">
-    <div class="wrap invite__grid">
-      <figure class="invite__poster">
-        <img src="img/pozvanka.jpg" alt="Pozvánka na slavnostní otevření Zlatnictví Mari, neděle 20. prosince 2026 ve 14:00" width="900" height="1125" loading="lazy" decoding="async">
-      </figure>
-      <div class="invite__copy">
-        <p class="eyebrow eyebrow--light">Srdečně vás zveme</p>
-        <h2 class="invite__title">Slavnostní<br>otevření</h2>
-        <span class="ornament ornament--light" aria-hidden="true"></span>
-        <p class="invite__date">Neděle 20. prosince 2026<br><span>ve 14:00</span></p>
-        <p class="invite__place">Zlatnictví Mari s.r.o.<br>Znojemská 647/5, 586 01 Jihlava</p>
-        <div class="hero__actions">
-          <a class="btn btn--gold" href="prodejna.html#otevreni">Prodejna</a>
-          <a class="btn btn--ghost" href="https://maps.google.com/?q=Znojemsk%C3%A1+647%2F5%2C+586+01+Jihlava">Mapa</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section visit">
-    <div class="wrap visit__grid">
-      <div class="visit__copy">
-        <p class="eyebrow">Navštivte nás</p>
-        <h2 class="section-title">Prodejna v Jihlavě</h2>
-        <span class="ornament ornament--left" aria-hidden="true"></span>
-        <p class="visit__addr"><strong>Zlatnictví Mari s.r.o.</strong><br>Znojemská 647/5<br>586 01 Jihlava</p>
-        <div class="infoblock">
-          <h3>Otevírací doba</h3>
-          <dl class="hours">
-          <div><dt>Pondělí – pátek</dt><dd>9:00–18:00</dd></div>
-          <div><dt>Sobota</dt><dd>10:00–14:00</dd></div>
-          <div><dt>Neděle</dt><dd>zavřeno</dd></div>
-        </dl>
-        </div>
-        <div class="infoblock">
-          <h3>Kontakt</h3>
-          <p class="visit__phones"><a href="tel:+420775453852"><small>Edvin Balogh</small>775 453 852</a><a href="tel:+420775440974"><small>Baloh Nataliia</small>775 440 974</a></p>
-          <p><a class="maillink" href="mailto:Zlatnictvi2026@gmail.com">Zlatnictvi2026@gmail.com</a></p>
-        </div>
+  <section class="store">
+    <div class="wrap store__grid">
+      <div>
+        <h2>Prodejna</h2>
+        <p>Zlatnictví Mari s.r.o.</p>
+        <p>Znojemská 647/5, 586 01 Jihlava</p>
+        <p>Otevírací doba: Po–Pá 9:00–18:00, So 10:00–14:00, Ne zavřeno.</p>
+        <p>Slavnostní otevření v neděli 20. prosince 2026 ve 14:00.</p>
         <div class="store__actions">
-          <a class="btn" href="prodejna.html">O prodejně</a>
-          <a class="btn btn--line" href="kontakt.html">Kontakt</a>
+          <a class="btn" href="prodejna.html">Prodejna</a>
+          <a class="btn btn--line" href="https://maps.google.com/?q=Znojemsk%C3%A1+647%2F5%2C+586+01+Jihlava">Mapa</a>
         </div>
       </div>
+      <a class="frame" href="prodejna.html"><img src="img/prodejna.jpg" alt="Zlatnictví Mari, Znojemská 647/5, Jihlava"></a>
     </div>
   </section>
 </main>
 <footer class="footer">
-  <div class="wrap footer__brand">
-    <span class="footer__kicker">Zlatnictví</span>
-    <span class="footer__name">Mari</span>
-    <span class="footer__sub">s.r.o. · Zlaté šperky</span>
-  </div>
   <div class="wrap footer__grid">
     <div>
       <h2>Kontakt</h2>
-      <p class="footer__firm">Zlatnictví Mari s.r.o.<br>Znojemská 647/5, 586 01 Jihlava</p>
-      <div class="footer__phones"><a href="tel:+420775453852"><small>Edvin Balogh</small>775 453 852</a>
-        <a href="tel:+420775440974"><small>Baloh Nataliia</small>775 440 974</a></div>
+      <div class="footer__phones"><a href="tel:+420775453852">Edvin Balogh 775 453 852</a>
+        <a href="tel:+420775440974">Baloh Nataliia 775 440 974</a></div>
       <p><a href="mailto:Zlatnictvi2026@gmail.com">Zlatnictvi2026@gmail.com</a></p>
-      <p><a class="footer__map" href="https://maps.google.com/?q=Znojemsk%C3%A1+647%2F5%2C+586+01+Jihlava">Zobrazit na mapě</a></p>
+      <p>Znojemská 647/5, 586 01 Jihlava</p>
     </div>
     <div>
       <h2>Otevírací doba</h2>
@@ -248,15 +243,12 @@
           <div><dt>Sobota</dt><dd>10:00–14:00</dd></div>
           <div><dt>Neděle</dt><dd>zavřeno</dd></div>
         </dl>
-      <p class="footer__invite">Slavnostní otevření<br>neděle 20. 12. 2026 ve 14:00</p>
+      <h2 style="margin-top:26px">Kategorie</h2>
+      <ul><li><a href="sperky.html">Všechny šperky</a></li><li><a href="prsteny.html">Prsteny</a></li><li><a href="nausnice.html">Náušnice</a></li><li><a href="retizky.html">Řetízky</a></li><li><a href="privesky.html">Přívěsky</a></li></ul>
     </div>
     <div>
-      <h2>Šperky</h2>
-      <ul class="footer__cats"><li><a href="sperky.html">Všechny šperky</a></li><li><a href="prsteny.html">Prsteny</a></li><li><a href="nausnice.html">Náušnice</a></li><li><a href="retizky.html">Řetízky</a></li><li><a href="privesky.html">Přívěsky</a></li><li><a href="naramky.html">Náramky</a></li><li><a href="krizky.html">Křížky</a></li><li><a href="hodinky.html">Hodinky</a></li><li><a href="broze.html">Brože</a></li></ul>
-    </div>
-    <div>
-      <h2>Zlatnictví Mari</h2>
-      <ul><li><a href="index.html">Úvod</a></li><li><a href="prodejna.html">Prodejna</a></li><li><a href="prodejna.html#otevreni">Slavnostní otevření</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+      <h2>Další</h2>
+      <ul><li><a href="naramky.html">Náramky</a></li><li><a href="krizky.html">Křížky</a></li><li><a href="hodinky.html">Hodinky</a></li><li><a href="broze.html">Brože</a></li><li><a href="prodejna.html">Prodejna</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="https://maps.google.com/?q=Znojemsk%C3%A1+647%2F5%2C+586+01+Jihlava">Mapa</a></li></ul>
     </div>
   </div>
   <div class="wrap footer__bottom">
