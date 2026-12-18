@@ -59,7 +59,6 @@
     [/p[rř][ií]v|priv/i, "privesky.html"],
     [/n[aá]ram/i, "naramky.html"],
     [/k[rř][ií][zž]|kriz/i, "krizky.html"],
-    [/hodin/i, "hodinky.html"],
     [/bro[zž]/i, "broze.html"],
     [/šperk|sperk|katalog|v[yý]b[eě]r/i, "sperky.html"]
   ];
